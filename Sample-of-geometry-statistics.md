@@ -1,0 +1,1 @@
+This section is devoted to show some differences in the behavior of the cardinalities generated for the geometries $Z_8$ and $Z_{12}$.
