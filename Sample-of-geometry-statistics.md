@@ -38,7 +38,7 @@ We present the analysis of the five numbers for all features
 
 
 If we analyze by characteristics
-
 ![](https://github.com/enriqueescalante/makedataset/blob/master/Statistics/count_mean_feature_z12.png)
+![](https://github.com/enriqueescalante/makedataset/blob/master/Statistics/count_median_feature_z12.png)
 
 
