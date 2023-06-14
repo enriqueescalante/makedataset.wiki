@@ -1,11 +1,12 @@
+# Statistical analysis 
+
 One of the most important challenges in the dimensional reduction of the parameters describing an orbifold is the matching of the statistics of the characteristics (cardinalities) representing each group of space corresponding to each orbifold.
 
 In this section, we present a statistical review of the differences between the cardinality distributions for two particular geometries, $Z_{8}$-I_1_1 and $Z_{12}$-I_1_1.
 
+## $Z_{12}$ geometry
 
-
-
-
+We present the analysis of the five numbers for all features 
 
 |      |   count |   mean |   std |   min |   25% |   50% |   75% |   max |
 |:-----|--------:|-------:|------:|------:|------:|------:|------:|------:|
@@ -28,3 +29,16 @@ In this section, we present a statistical review of the differences between the 
 | N312 |  300000 |   7.93 |  6.12 |     0 |     4 |     6 |    10 |   126 |
 | N321 |  300000 |  18.89 | 11.05 |     0 |    12 |    16 |    22 |   128 |
 | N322 |  300000 |  18.9  | 11.07 |     0 |    12 |    16 |    22 |   128 |
+
+
+![](https://github.com/enriqueescalante/makedataset/blob/master/Statistics/count_mean_z12.png)
+![](https://github.com/enriqueescalante/makedataset/blob/master/Statistics/count_median_z12.png)
+![](https://github.com/enriqueescalante/makedataset/blob/master/Statistics/count_std_z12.png)
+
+
+
+If we analyze by characteristics
+
+![](https://github.com/enriqueescalante/makedataset/blob/master/Statistics/count_mean_feature_z12.png)
+
+
