@@ -38,7 +38,14 @@ We present the analysis of the five numbers for all features
 
 
 If we analyze by characteristics
+
 ![](https://github.com/enriqueescalante/makedataset/blob/master/Statistics/count_mean_feature_z12.png)
 ![](https://github.com/enriqueescalante/makedataset/blob/master/Statistics/count_median_feature_z12.png)
+
+
+Continuing with the analysis, the correlation matrix is presented, where the Person coefficient is calculated for all pairs of characteristics. In this graph we can notice the presence of highly correlated variables.
+
+
+![](https://github.com/enriqueescalante/makedataset/blob/master/Statistics/correlation_z12.png)
 
 
