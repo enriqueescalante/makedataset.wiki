@@ -49,3 +49,6 @@ Continuing with the analysis, the correlation matrix is presented, where the Per
 ![](https://github.com/enriqueescalante/makedataset/blob/master/Statistics/correlation_z12.png)
 
 
+|      |    |    |    |
+|:-----|--------:|------:|------:|
+|![](https://github.com/enriqueescalante/makedataset/blob/master/Statistics/joinplot_z12818.png)|![](https://github.com/enriqueescalante/makedataset/blob/master/Statistics/joinplot_z1289.png) |![](https://github.com/enriqueescalante/makedataset/blob/master/Statistics/joinplot_z12910.png) |![](https://github.com/enriqueescalante/makedataset/blob/master/Statistics/joinplot_z12911.png)|
