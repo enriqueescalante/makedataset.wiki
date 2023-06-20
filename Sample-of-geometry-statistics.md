@@ -35,7 +35,7 @@ We present the analysis of the five numbers for all features
 ![](https://github.com/enriqueescalante/makedataset/blob/master/Statistics/count_median_z12.png)
 ![](https://github.com/enriqueescalante/makedataset/blob/master/Statistics/count_std_z12.png)
 
-If we analyze by characteristics, [in this link](https://github.com/enriqueescalante/makedataset/wiki/Z_12-histograms-and-hexplot#univariant-analysis)
+If we analyze by characteristics, [in this link.](https://github.com/enriqueescalante/makedataset/wiki/Z_12-histograms-and-hexplot#univariant-analysis)
 
 
 Continuing with the analysis, the correlation matrix is presented, where the Person coefficient is calculated for all pairs of characteristics. In this graph we can notice the presence of highly correlated variables.
