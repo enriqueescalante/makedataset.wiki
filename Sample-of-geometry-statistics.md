@@ -35,12 +35,7 @@ We present the analysis of the five numbers for all features
 ![](https://github.com/enriqueescalante/makedataset/blob/master/Statistics/count_median_z12.png)
 ![](https://github.com/enriqueescalante/makedataset/blob/master/Statistics/count_std_z12.png)
 
-
-
-If we analyze by characteristics
-
-![](https://github.com/enriqueescalante/makedataset/blob/master/Statistics/count_mean_feature_z12.png)
-![](https://github.com/enriqueescalante/makedataset/blob/master/Statistics/count_median_feature_z12.png)
+If we analyze by characteristics, 
 
 
 Continuing with the analysis, the correlation matrix is presented, where the Person coefficient is calculated for all pairs of characteristics. In this graph we can notice the presence of highly correlated variables.
@@ -48,15 +43,40 @@ Continuing with the analysis, the correlation matrix is presented, where the Per
 
 ![](https://github.com/enriqueescalante/makedataset/blob/master/Statistics/correlation_z12.png)
 
-
-|      |    |    |    |
-|:-----|--------:|------:|------:|
-|![](https://github.com/enriqueescalante/makedataset/blob/master/Statistics/joinplot_z12818.png)|![](https://github.com/enriqueescalante/makedataset/blob/master/Statistics/joinplot_z1289.png) |![](https://github.com/enriqueescalante/makedataset/blob/master/Statistics/joinplot_z12910.png) |![](https://github.com/enriqueescalante/makedataset/blob/master/Statistics/joinplot_z12911.png)|
-
-
+We can see bivariate analysis for each pair of characteristics 
 
 ## $Z_8$ geometry
 
 Now we will analyze the Z8 geometry, where we will visualize the statistical differences with respect to the Z12 geometry.
+|      |   count |   mean |   std |   min |   25% |   50% |   75% |   max |
+|:-----|--------:|-------:|------:|------:|------:|------:|------:|------:|
+| U1   |  292053 |   6.97 |  1.83 |     1 |     6 |     7 |     8 |    15 |
+| N1   |  292053 |  16.26 | 10.85 |     0 |    10 |    14 |    20 |   126 |
+| N2   |  292053 |  16.26 | 10.84 |     0 |    10 |    14 |    20 |   126 |
+| N111 |  292053 |  42.85 | 18.35 |    22 |    30 |    42 |    52 |   126 |
+| N112 |  292053 |  42.78 | 18.27 |    22 |    30 |    42 |    52 |   126 |
+| N121 |  292053 |  37.38 | 14.65 |    22 |    26 |    32 |    42 |   126 |
+| N122 |  292053 |  37.33 | 14.6  |    22 |    26 |    32 |    42 |   126 |
+| N131 |  292053 |  37.27 | 14.52 |    22 |    26 |    32 |    42 |   126 |
+| N132 |  292053 |  37.24 | 14.46 |    22 |    26 |    32 |    42 |   126 |
+| N211 |  292053 |  37.26 | 14.41 |    22 |    26 |    32 |    42 |   126 |
+| N212 |  292053 |  37.21 | 14.37 |    22 |    26 |    32 |    42 |   126 |
+| N221 |  292053 |  42.85 | 18.35 |    22 |    30 |    42 |    52 |   126 |
+| N222 |  292053 |  42.78 | 18.27 |    22 |    30 |    42 |    52 |   126 |
+| N231 |  292053 |  37.38 | 14.65 |    22 |    26 |    32 |    42 |   126 |
+| N232 |  292053 |  37.33 | 14.6  |    22 |    26 |    32 |    42 |   126 |
+| N311 |  292053 |  37.27 | 14.52 |    22 |    26 |    32 |    42 |   126 |
+| N312 |  292053 |  37.24 | 14.46 |    22 |    26 |    32 |    42 |   126 |
+| N321 |  292053 |  37.26 | 14.41 |    22 |    26 |    32 |    42 |   126 |
+| N322 |  292053 |  37.21 | 14.37 |    22 |    26 |    32 |    42 |   126 |
 
 
+![](https://github.com/enriqueescalante/makedataset/blob/master/Statistics/count_mean_z8.png)
+![](https://github.com/enriqueescalante/makedataset/blob/master/Statistics/count_median_z8.png)
+![](https://github.com/enriqueescalante/makedataset/blob/master/Statistics/count_std_z8.png)
+
+The correlation map for $Z_8$ is as follows
+
+
+
+![](https://github.com/enriqueescalante/makedataset/blob/master/Statistics/correlation_z8.png)
