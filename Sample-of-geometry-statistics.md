@@ -1,12 +1,12 @@
 # Statistical analysis 
 
-One of the most important challenges in the dimensional reduction of the parameters describing an orbifold is the matching of the statistics of the characteristics (cardinalities) representing each group of space corresponding to each orbifold.
+One of the most important challenges in the dimensional reduction of the parameters describing an orbifold is the matching of the statistics of the characteristics (cardinalities) representing each space group corresponding to each orbifold.
 
 In this section, we present a statistical review of the differences between the cardinality distributions for two particular geometries, $Z_{8}$-I_1_1 and $Z_{12}$-I_1_1.
 
 ## $Z_{12}$ geometry
 
-We present the analysis of the five numbers for all features 
+We present the "five numbers analysis" for all features 
 
 |      |   count |   mean |   std |   min |   25% |   50% |   75% |   max |
 |:-----|--------:|-------:|------:|------:|------:|------:|------:|------:|
@@ -38,7 +38,7 @@ We present the analysis of the five numbers for all features
 If we analyze by characteristics, [in this link.](https://github.com/enriqueescalante/makedataset/wiki/Z_12-histograms-and-hexplot#univariant-analysis)
 
 
-Continuing with the analysis, the correlation matrix is presented, where the Person coefficient is calculated for all pairs of characteristics. In this graph we can notice the presence of highly correlated variables.
+Continuing with the analysis, the correlation matrix is presented, where the Person coefficient is calculated for all pairs of characteristics. In this graph, we can notice the presence of highly correlated variables.
 
 
 ![](https://github.com/enriqueescalante/makedataset/blob/master/Statistics/correlation_z12.png)
@@ -48,6 +48,7 @@ We can see bivariate analysis for each pair of characteristics, [in this link](h
 ## $Z_8$ geometry
 
 Now we will analyze the Z8 geometry, where we will visualize the statistical differences with respect to the Z12 geometry.
+
 |      |   count |   mean |   std |   min |   25% |   50% |   75% |   max |
 |:-----|--------:|-------:|------:|------:|------:|------:|------:|------:|
 | U1   |  292053 |   6.97 |  1.83 |     1 |     6 |     7 |     8 |    15 |
